@@ -1,0 +1,486 @@
+{
+  "target_precision": 0.9,
+  "test_rows": 4879,
+  "models": {
+    "tfidf_linear": {
+      "method": "global",
+      "fit_target": 0.9,
+      "test": {
+        "coverage": 0.0666,
+        "precision": 0.9137,
+        "questions_all_correct": 0.9108,
+        "tags_per_auto_question": 1.03
+      },
+      "test_ci95": {
+        "coverage": [
+          0.0592,
+          0.0736
+        ],
+        "precision": [
+          0.8825,
+          0.9412
+        ]
+      },
+      "test_read_off_90": {
+        "coverage": 0.1658,
+        "precision": 0.9003,
+        "questions_all_correct": 0.8937,
+        "tags_per_auto_question": 1.08
+      },
+      "tags_ever_auto": 284,
+      "curve": [
+        {
+          "fit_target": 0.3,
+          "coverage": 0.998,
+          "precision": 0.2999,
+          "questions_all_correct": 0.0244,
+          "tags_per_auto_question": 5.73
+        },
+        {
+          "fit_target": 0.4,
+          "coverage": 0.9789,
+          "precision": 0.4026,
+          "questions_all_correct": 0.1208,
+          "tags_per_auto_question": 3.79
+        },
+        {
+          "fit_target": 0.5,
+          "coverage": 0.917,
+          "precision": 0.5025,
+          "questions_all_correct": 0.2734,
+          "tags_per_auto_question": 2.65
+        },
+        {
+          "fit_target": 0.6,
+          "coverage": 0.7983,
+          "precision": 0.5977,
+          "questions_all_correct": 0.4537,
+          "tags_per_auto_question": 1.98
+        },
+        {
+          "fit_target": 0.7,
+          "coverage": 0.6157,
+          "precision": 0.7081,
+          "questions_all_correct": 0.6302,
+          "tags_per_auto_question": 1.52
+        },
+        {
+          "fit_target": 0.75,
+          "coverage": 0.5015,
+          "precision": 0.7587,
+          "questions_all_correct": 0.7066,
+          "tags_per_auto_question": 1.35
+        },
+        {
+          "fit_target": 0.8,
+          "coverage": 0.3966,
+          "precision": 0.8054,
+          "questions_all_correct": 0.7711,
+          "tags_per_auto_question": 1.24
+        },
+        {
+          "fit_target": 0.85,
+          "coverage": 0.2138,
+          "precision": 0.8732,
+          "questions_all_correct": 0.8629,
+          "tags_per_auto_question": 1.11
+        },
+        {
+          "fit_target": 0.9,
+          "coverage": 0.0666,
+          "precision": 0.9137,
+          "questions_all_correct": 0.9108,
+          "tags_per_auto_question": 1.03
+        },
+        {
+          "fit_target": 0.93,
+          "coverage": 0.0158,
+          "precision": 0.9481,
+          "questions_all_correct": 0.9481,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.95,
+          "coverage": 0.0133,
+          "precision": 0.9385,
+          "questions_all_correct": 0.9385,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.97,
+          "coverage": 0.0006,
+          "precision": 1.0,
+          "questions_all_correct": 1.0,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.99,
+          "coverage": 0.0006,
+          "precision": 1.0,
+          "questions_all_correct": 1.0,
+          "tags_per_auto_question": 1.0
+        }
+      ]
+    },
+    "knn_vote": {
+      "method": "global",
+      "fit_target": 0.9,
+      "test": {
+        "coverage": 0.0996,
+        "precision": 0.9109,
+        "questions_all_correct": 0.9115,
+        "tags_per_auto_question": 1.02
+      },
+      "test_ci95": {
+        "coverage": [
+          0.0914,
+          0.108
+        ],
+        "precision": [
+          0.8836,
+          0.9348
+        ]
+      },
+      "test_read_off_90": {
+        "coverage": 0.1066,
+        "precision": 0.9004,
+        "questions_all_correct": 0.9,
+        "tags_per_auto_question": 1.02
+      },
+      "tags_ever_auto": 284,
+      "curve": [
+        {
+          "fit_target": 0.3,
+          "coverage": 1.0,
+          "precision": 0.3037,
+          "questions_all_correct": 0.0184,
+          "tags_per_auto_question": 5.11
+        },
+        {
+          "fit_target": 0.4,
+          "coverage": 0.9906,
+          "precision": 0.4039,
+          "questions_all_correct": 0.1241,
+          "tags_per_auto_question": 3.23
+        },
+        {
+          "fit_target": 0.5,
+          "coverage": 0.9195,
+          "precision": 0.5097,
+          "questions_all_correct": 0.3197,
+          "tags_per_auto_question": 2.18
+        },
+        {
+          "fit_target": 0.6,
+          "coverage": 0.7709,
+          "precision": 0.6062,
+          "questions_all_correct": 0.498,
+          "tags_per_auto_question": 1.61
+        },
+        {
+          "fit_target": 0.7,
+          "coverage": 0.5745,
+          "precision": 0.7032,
+          "questions_all_correct": 0.6511,
+          "tags_per_auto_question": 1.29
+        },
+        {
+          "fit_target": 0.75,
+          "coverage": 0.4626,
+          "precision": 0.7488,
+          "questions_all_correct": 0.7164,
+          "tags_per_auto_question": 1.19
+        },
+        {
+          "fit_target": 0.8,
+          "coverage": 0.3484,
+          "precision": 0.7854,
+          "questions_all_correct": 0.7676,
+          "tags_per_auto_question": 1.12
+        },
+        {
+          "fit_target": 0.85,
+          "coverage": 0.2168,
+          "precision": 0.8475,
+          "questions_all_correct": 0.8403,
+          "tags_per_auto_question": 1.05
+        },
+        {
+          "fit_target": 0.9,
+          "coverage": 0.0996,
+          "precision": 0.9109,
+          "questions_all_correct": 0.9115,
+          "tags_per_auto_question": 1.02
+        },
+        {
+          "fit_target": 0.93,
+          "coverage": 0.0541,
+          "precision": 0.9434,
+          "questions_all_correct": 0.9432,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.95,
+          "coverage": 0.0047,
+          "precision": 0.913,
+          "questions_all_correct": 0.913,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.97,
+          "coverage": 0.0043,
+          "precision": 0.9048,
+          "questions_all_correct": 0.9048,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.99,
+          "coverage": 0.0043,
+          "precision": 0.9048,
+          "questions_all_correct": 0.9048,
+          "tags_per_auto_question": 1.0
+        }
+      ]
+    },
+    "transformer": {
+      "method": "global",
+      "fit_target": 0.92,
+      "test": {
+        "coverage": 0.0988,
+        "precision": 0.9215,
+        "questions_all_correct": 0.9212,
+        "tags_per_auto_question": 1.0
+      },
+      "test_ci95": {
+        "coverage": [
+          0.0908,
+          0.1072
+        ],
+        "precision": [
+          0.8978,
+          0.9442
+        ]
+      },
+      "test_read_off_90": {
+        "coverage": 0.2324,
+        "precision": 0.8997,
+        "questions_all_correct": 0.8977,
+        "tags_per_auto_question": 1.02
+      },
+      "tags_ever_auto": 284,
+      "curve": [
+        {
+          "fit_target": 0.3,
+          "coverage": 0.9957,
+          "precision": 0.2995,
+          "questions_all_correct": 0.0521,
+          "tags_per_auto_question": 5.73
+        },
+        {
+          "fit_target": 0.4,
+          "coverage": 0.9863,
+          "precision": 0.3998,
+          "questions_all_correct": 0.1251,
+          "tags_per_auto_question": 3.93
+        },
+        {
+          "fit_target": 0.5,
+          "coverage": 0.9715,
+          "precision": 0.4975,
+          "questions_all_correct": 0.2568,
+          "tags_per_auto_question": 2.78
+        },
+        {
+          "fit_target": 0.6,
+          "coverage": 0.9361,
+          "precision": 0.6005,
+          "questions_all_correct": 0.4274,
+          "tags_per_auto_question": 2.02
+        },
+        {
+          "fit_target": 0.7,
+          "coverage": 0.8344,
+          "precision": 0.7015,
+          "questions_all_correct": 0.6102,
+          "tags_per_auto_question": 1.52
+        },
+        {
+          "fit_target": 0.75,
+          "coverage": 0.7452,
+          "precision": 0.7542,
+          "questions_all_correct": 0.6983,
+          "tags_per_auto_question": 1.34
+        },
+        {
+          "fit_target": 0.8,
+          "coverage": 0.6149,
+          "precision": 0.8077,
+          "questions_all_correct": 0.7793,
+          "tags_per_auto_question": 1.18
+        },
+        {
+          "fit_target": 0.85,
+          "coverage": 0.4191,
+          "precision": 0.8601,
+          "questions_all_correct": 0.8513,
+          "tags_per_auto_question": 1.08
+        },
+        {
+          "fit_target": 0.9,
+          "coverage": 0.1267,
+          "precision": 0.9164,
+          "questions_all_correct": 0.9159,
+          "tags_per_auto_question": 1.01
+        },
+        {
+          "fit_target": 0.93,
+          "coverage": 0.0885,
+          "precision": 0.9169,
+          "questions_all_correct": 0.9167,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.95,
+          "coverage": 0.0506,
+          "precision": 0.9271,
+          "questions_all_correct": 0.9271,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.97,
+          "coverage": 0.0068,
+          "precision": 0.9394,
+          "questions_all_correct": 0.9394,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.99,
+          "coverage": 0.0068,
+          "precision": 0.9394,
+          "questions_all_correct": 0.9394,
+          "tags_per_auto_question": 1.0
+        }
+      ]
+    },
+    "int8_served": {
+      "method": "global",
+      "fit_target": 0.91,
+      "test": {
+        "coverage": 0.1506,
+        "precision": 0.9133,
+        "questions_all_correct": 0.9129,
+        "tags_per_auto_question": 1.0
+      },
+      "test_ci95": {
+        "coverage": [
+          0.1408,
+          0.1605
+        ],
+        "precision": [
+          0.8928,
+          0.9333
+        ]
+      },
+      "test_read_off_90": {
+        "coverage": 0.2347,
+        "precision": 0.9003,
+        "questions_all_correct": 0.8987,
+        "tags_per_auto_question": 1.02
+      },
+      "tags_ever_auto": 284,
+      "curve": [
+        {
+          "fit_target": 0.3,
+          "coverage": 0.9936,
+          "precision": 0.2986,
+          "questions_all_correct": 0.0524,
+          "tags_per_auto_question": 5.69
+        },
+        {
+          "fit_target": 0.4,
+          "coverage": 0.984,
+          "precision": 0.3996,
+          "questions_all_correct": 0.1343,
+          "tags_per_auto_question": 3.87
+        },
+        {
+          "fit_target": 0.5,
+          "coverage": 0.9674,
+          "precision": 0.5006,
+          "questions_all_correct": 0.2633,
+          "tags_per_auto_question": 2.76
+        },
+        {
+          "fit_target": 0.6,
+          "coverage": 0.9315,
+          "precision": 0.5967,
+          "questions_all_correct": 0.4235,
+          "tags_per_auto_question": 2.02
+        },
+        {
+          "fit_target": 0.7,
+          "coverage": 0.8299,
+          "precision": 0.7015,
+          "questions_all_correct": 0.6115,
+          "tags_per_auto_question": 1.51
+        },
+        {
+          "fit_target": 0.75,
+          "coverage": 0.7374,
+          "precision": 0.7537,
+          "questions_all_correct": 0.7021,
+          "tags_per_auto_question": 1.32
+        },
+        {
+          "fit_target": 0.8,
+          "coverage": 0.5919,
+          "precision": 0.808,
+          "questions_all_correct": 0.7819,
+          "tags_per_auto_question": 1.18
+        },
+        {
+          "fit_target": 0.85,
+          "coverage": 0.3978,
+          "precision": 0.867,
+          "questions_all_correct": 0.8588,
+          "tags_per_auto_question": 1.07
+        },
+        {
+          "fit_target": 0.9,
+          "coverage": 0.1642,
+          "precision": 0.9069,
+          "questions_all_correct": 0.9064,
+          "tags_per_auto_question": 1.01
+        },
+        {
+          "fit_target": 0.93,
+          "coverage": 0.0939,
+          "precision": 0.9239,
+          "questions_all_correct": 0.9236,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.95,
+          "coverage": 0.0445,
+          "precision": 0.9263,
+          "questions_all_correct": 0.9263,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.97,
+          "coverage": 0.0244,
+          "precision": 0.9412,
+          "questions_all_correct": 0.9412,
+          "tags_per_auto_question": 1.0
+        },
+        {
+          "fit_target": 0.99,
+          "coverage": 0.0082,
+          "precision": 0.95,
+          "questions_all_correct": 0.95,
+          "tags_per_auto_question": 1.0
+        }
+      ]
+    }
+  }
+}

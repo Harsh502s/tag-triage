@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tag review</title>
+  <link rel="stylesheet" href="/static/review.css">
+  <script src="/static/review.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Tag review</h1>
+    <p>Public demo: anything submitted here is visible to every visitor, so do not paste private
+      text. The queue is temporary and is cleared when the service restarts.</p>
+
+    <form id="ask">
+      <h2>Try a question</h2>
+      <label>Title <input name="title" required maxlength="300"></label>
+      <label>Body <textarea name="body" required maxlength="30000" rows="5"></textarea></label>
+      <button>Tag it</button>
+      <p id="result" role="status"></p>
+    </form>
+
+    <h2>Waiting for review</h2>
+    <label id="token-row" hidden>Review token <input id="token" type="password"></label>
+    <datalist id="vocab"></datalist>
+    <p id="status" role="status"></p>
+    <div id="items"></div>
+  </main>
+</body>
+</html>

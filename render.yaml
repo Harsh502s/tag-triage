@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: tag-triage
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      # Base URL of the model files, e.g. https://huggingface.co/<user>/<repo>/resolve/main
+      - key: MODEL_URL
+        sync: false
+      # Optional: if set, saving a correction needs this token.
+      - key: REVIEW_TOKEN
+        sync: false

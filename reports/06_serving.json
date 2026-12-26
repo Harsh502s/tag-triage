@@ -1,0 +1,18 @@
+{
+  "max_length": 384,
+  "latency_text_source": "val",
+  "platform": "win32",
+  "rows_scored": 9758,
+  "fp32_onnx_mb": 268.81,
+  "int8_onnx_mb": 67.58,
+  "tokenizer_mb": 0.71,
+  "int8_logit_abs_diff_mean": 0.1722,
+  "int8_logit_abs_diff_max": 2.4557,
+  "rss_mb": 171.0,
+  "peak_rss_mb": 187.6,
+  "latency_ms_p50": 73.56,
+  "latency_ms_p95": 208.12,
+  "latency_ms_max_length_p50": 208.3,
+  "latency_samples": 100,
+  "threads": 1
+}

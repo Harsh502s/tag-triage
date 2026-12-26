@@ -1,0 +1,123 @@
+{
+  "sample": {
+    "rows": 500,
+    "seed": 42,
+    "split": "test",
+    "batch": 10
+  },
+  "max_chars_per_question": 1000,
+  "shortlist": {
+    "source": "linear",
+    "size": 35,
+    "val_recall_by_size": {
+      "linear": {
+        "20": 0.9074,
+        "25": 0.9206,
+        "30": 0.9339,
+        "35": 0.9413,
+        "40": 0.9498,
+        "50": 0.9611
+      },
+      "knn": {
+        "20": 0.8579,
+        "25": 0.8788,
+        "30": 0.8912,
+        "35": 0.9012,
+        "40": 0.9099,
+        "50": 0.9244
+      },
+      "linear_knn_mean": {
+        "20": 0.8961,
+        "25": 0.9121,
+        "30": 0.925,
+        "35": 0.9343,
+        "40": 0.9411,
+        "50": 0.9512
+      }
+    },
+    "val_recall": 0.9413,
+    "sample_recall": 0.9351
+  },
+  "llm": {
+    "gemini": {
+      "model": "gemini-3.5-flash-lite",
+      "complete": true,
+      "rows_scored": 500,
+      "rows_without_answer": 0,
+      "calls": 50,
+      "api_attempts_this_run": 0,
+      "stopped": null,
+      "quality": {
+        "precision": 0.3398,
+        "recall": 0.6038,
+        "micro_f1": 0.4349,
+        "macro_f1": 0.3321,
+        "tags_per_question": 4.108,
+        "p@1": 0.556,
+        "p@3": 0.3947,
+        "p@5": 0.2792
+      },
+      "latency_s_per_call": {
+        "mean": 1.377,
+        "p50": 1.307,
+        "p95": 1.801
+      },
+      "tokens": {
+        "input": 153278,
+        "output": 17303,
+        "total": 170581
+      }
+    },
+    "groq": {
+      "model": "openai/gpt-oss-120b",
+      "complete": false,
+      "rows_scored": 70,
+      "rows_without_answer": 0,
+      "calls": 7,
+      "api_attempts_this_run": 5,
+      "stopped": "HTTP 429",
+      "quality": {
+        "precision": 0.3028,
+        "recall": 0.4393,
+        "micro_f1": 0.3585,
+        "macro_f1": 0.1188,
+        "tags_per_question": 3.5857,
+        "p@1": 0.5571,
+        "p@3": 0.3286,
+        "p@5": 0.2171
+      },
+      "latency_s_per_call": {
+        "mean": 1.353,
+        "p50": 1.401,
+        "p95": 1.609
+      },
+      "tokens": {
+        "input": 20372,
+        "output": 4799,
+        "total": 25171
+      }
+    }
+  },
+  "same_rows": {
+    "tfidf_linear": {
+      "precision": 0.5316,
+      "recall": 0.5173,
+      "micro_f1": 0.5243,
+      "macro_f1": 0.3289,
+      "tags_per_question": 2.25,
+      "p@1": 0.63,
+      "p@3": 0.4373,
+      "p@5": 0.3184
+    },
+    "transformer": {
+      "precision": 0.5519,
+      "recall": 0.5381,
+      "micro_f1": 0.5449,
+      "macro_f1": 0.3894,
+      "tags_per_question": 2.254,
+      "p@1": 0.668,
+      "p@3": 0.4447,
+      "p@5": 0.3248
+    }
+  }
+}
