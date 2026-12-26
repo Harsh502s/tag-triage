@@ -1,0 +1,6 @@
+# Runtime only (Docker image): no torch, transformers or pandas.
+fastapi==0.168.5
+uvicorn==0.58.0
+onnxruntime==1.32.0
+tokenizers==0.23.3
+numpy==2.5.5

@@ -1,0 +1,24 @@
+{
+  "source_commit": "0757fcdad84102b3ef124eed633c94ffea855367",
+  "raw_rows": 48811,
+  "dropped": {
+    "missing_value": 0,
+    "contract": 1,
+    "duplicate": 20
+  },
+  "rows": 48790,
+  "split_rows": {
+    "train": 39032,
+    "val": 4879,
+    "test": 4879
+  },
+  "distinct_tags": 2686,
+  "min_train_examples": 80,
+  "tags_predicted": 284,
+  "tag_instances_covered": 0.7387,
+  "rows_without_predicted_tag": {
+    "train": 1769,
+    "val": 246,
+    "test": 234
+  }
+}

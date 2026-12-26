@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tag-triage"
+version = "0.1.0"
+description = "Auto-tags Stack Exchange questions when confident, sends the rest to review."
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "pandas", "pyarrow", "scikit-learn>=1.10", "joblib"]
+
+[project.optional-dependencies]
+serve = ["fastapi", "uvicorn", "onnxruntime", "tokenizers"]
+train = ["torch==2.11.0", "transformers==5.27.1", "mlflow==3.19.0", "matplotlib", "onnx", "psutil"]
+dev = ["pytest", "ruff", "httpx", "onnx"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

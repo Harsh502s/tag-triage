@@ -1,0 +1,9 @@
+body { font: 16px/1.5 system-ui, sans-serif; margin: 0; color: #1d1d1f; background: #fff; }
+main { max-width: 44rem; margin: 0 auto; padding: 1rem; }
+label { display: block; margin: .5rem 0; }
+input:not([type=checkbox]), textarea { box-sizing: border-box; width: 100%; font: inherit; padding: .4rem; }
+button { font: inherit; padding: .4rem 1rem; }
+article { border-top: 1px solid #ccc; padding: .5rem 0 1rem; overflow-wrap: anywhere; }
+.body { white-space: pre-wrap; max-height: 10rem; overflow: auto; }
+.choice { display: inline-block; margin-right: 1rem; }
+[hidden] { display: none !important; }
