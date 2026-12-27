@@ -1,7 +1,7 @@
 {
   "reference": {
-    "mean_confidence": 0.7696705460548401,
-    "review_rate": 0.8493999999999999
+    "mean_confidence": 0.7494688034057617,
+    "review_rate": 0.7696000000000001
   },
   "tolerance": {
     "mean_confidence": 0.1,
@@ -11,23 +11,23 @@
     "n": 500,
     "window": 500,
     "min_n": 50,
-    "mean_confidence": 0.7701,
-    "review_rate": 0.87,
+    "mean_confidence": 0.7557,
+    "review_rate": 0.756,
     "shifted": false
   },
   "shifted_title_only_val": {
     "n": 500,
     "window": 500,
     "min_n": 50,
-    "mean_confidence": 0.6873,
-    "review_rate": 0.882,
+    "mean_confidence": 0.6733,
+    "review_rate": 0.804,
     "shifted": false
   },
   "shifted_off_topic": {
     "n": 20,
     "window": 20,
     "min_n": 20,
-    "mean_confidence": 0.1634,
+    "mean_confidence": 0.1095,
     "review_rate": 1.0,
     "shifted": true
   }

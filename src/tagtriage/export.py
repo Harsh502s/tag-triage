@@ -60,7 +60,10 @@ def export(source: Path, target: Path, max_length: int, texts: list[str]) -> dic
             opset_version=17,
             dynamo=False,
         )
-        quantize_dynamic(full, target / "model.onnx", weight_type=QuantType.QInt8)
+        # reduce_range: without it, int8 sums saturate on CPUs lacking VNNI and scores differ by host
+        quantize_dynamic(
+            full, target / "model.onnx", weight_type=QuantType.QInt8, reduce_range=True
+        )
         full_mb = full.stat().st_size / 1e6
 
         small = serving.session(target / "model.onnx")

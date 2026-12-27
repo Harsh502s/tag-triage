@@ -4,10 +4,13 @@ Tags Stack Exchange data science and AI questions on its own when it is confiden
 rest to a person. A rebuild of
 [Autonomous-Text-Tagging-System](https://github.com/Harsh502s/Autonomous-Text-Tagging-System).
 
+Live: https://tag-triage.onrender.com (API docs at `/docs`, review page at `/review`). Free hosting,
+so the first request after a pause can take about a minute.
+
 ## Results
 
 <!-- results:start -->
-**The served model auto-tags 15.1% of test questions at 91.3% precision** (95% interval: coverage 14.1% to 16.1%, precision 89.3% to 93.3%). The rest goes to review.
+**The served model auto-tags 23.0% of test questions at 91.0% precision** (95% interval: coverage 22.0% to 24.2%, precision 89.2% to 92.5%). The rest goes to review.
 
 Data: 48,790 questions (39,032 train, 4,879 validation, 4,879 test), 284 tags with at least 80 training examples.
 
@@ -17,7 +20,7 @@ Data: 48,790 questions (39,032 train, 4,879 validation, 4,879 test), 284 tags wi
 |---|---|---|---|---|---|
 | TF-IDF + logistic regression | 0.638 | 0.433 | 0.572 | 0.513 | 0.409 |
 | Nearest-neighbour vote | 0.592 | 0.396 | 0.511 | 0.478 | 0.350 |
-| DistilBERT + asymmetric loss | 0.684 | 0.445 | 0.609 | 0.545 | 0.477 |
+| DistilBERT + asymmetric loss | 0.682 | 0.446 | 0.609 | 0.543 | 0.471 |
 
 ### Autonomy (test set)
 
@@ -25,12 +28,12 @@ Thresholds are chosen on validation only. The last column picks the cut-off on t
 
 | Model | Coverage | Precision | Coverage at 90%, cut-off read off test |
 |---|---|---|---|
-| TF-IDF + logistic regression | 6.7% | 91.4% | 16.6% |
-| Nearest-neighbour vote | 10.0% | 91.1% | 10.7% |
-| DistilBERT + asymmetric loss | 9.9% | 92.2% | 23.2% |
-| Same, int8 ONNX (served) | 15.1% | 91.3% | 23.5% |
+| TF-IDF + logistic regression | 5.5% | 92.5% | 16.6% |
+| Nearest-neighbour vote | 9.2% | 91.0% | 10.7% |
+| DistilBERT + asymmetric loss | 23.6% | 90.5% | 31.9% |
+| Same, int8 ONNX (served) | 23.0% | 91.0% | 25.9% |
 
-An auto-tagged question gets 1.00 tags on average.
+An auto-tagged question gets 1.01 tags on average.
 
 ![precision against coverage](reports/05_precision_coverage.png)
 
@@ -41,13 +44,13 @@ The LLM picks from a 35-tag shortlist (recall 93.5%) and reads the first 1,000 c
 | Model | Questions | Precision | Recall | Micro-F1 | Seconds per 10 | Tokens |
 |---|---|---|---|---|---|---|
 | gemini-3.5-flash-lite | 500 | 0.340 | 0.604 | 0.435 | 1.38 | 170,581 |
-| openai/gpt-oss-120b (partial, quota) | 70 | 0.303 | 0.439 | 0.358 | 1.35 | 25,171 |
+| openai/gpt-oss-120b (partial, quota) | 490 | 0.331 | 0.530 | 0.407 | 1.43 | 180,220 |
 | TF-IDF + logistic regression | 500 | 0.532 | 0.517 | 0.524 | - | 0 |
-| DistilBERT + asymmetric loss | 500 | 0.552 | 0.538 | 0.545 | - | 0 |
+| DistilBERT + asymmetric loss | 500 | 0.570 | 0.528 | 0.548 | - | 0 |
 
 ### Served model
 
-int8 ONNX, 68 MB, 171 MB resident memory, median 74 ms per question on one thread (measured on a laptop, not on Render).
+int8 ONNX, 68 MB, 173 MB resident memory, median 76 ms per question on one thread (measured on a laptop, not on Render).
 <!-- results:end -->
 
 ## Run it
