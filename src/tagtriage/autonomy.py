@@ -72,24 +72,27 @@ def outcome(p: np.ndarray, y: np.ndarray, thresholds: np.ndarray) -> dict:
     }
 
 
-def select(p_val: np.ndarray, y_val: np.ndarray) -> dict:
+def select(p_val: np.ndarray, y_val: np.ndarray, repeats: int = 20) -> dict:
     """Choose method and fit target using validation only.
 
     Thresholds are fitted on one half of validation and checked on the other, so the
-    choice allows for the optimism of fitting and measuring on the same rows.
+    choice allows for the optimism of fitting and measuring on the same rows. Results
+    are averaged over several halvings: a single one makes the choice jump around.
     """
-    order = np.random.default_rng(config.SEED).permutation(len(y_val))
-    fit, check = order[: len(order) // 2], order[len(order) // 2 :]
+    rng = np.random.default_rng(config.SEED)
+    half = len(y_val) // 2
+    halves = [np.split(rng.permutation(len(y_val)), [half]) for _ in range(repeats)]
     best = {"method": "per_tag", "fit_target": TARGET, "coverage": -1.0}
     for name, method in METHODS.items():
         for q in np.round(np.arange(0.80, 0.991, 0.01), 2):
-            got = outcome(p_val[check], y_val[check], method(p_val[fit], y_val[fit], q))
-            if (
-                got["precision"]
-                and got["precision"] >= TARGET
-                and got["coverage"] > best["coverage"]
-            ):
-                best = {"method": name, "fit_target": float(q), "coverage": got["coverage"]}
+            got = [
+                outcome(p_val[check], y_val[check], method(p_val[fit], y_val[fit], q))
+                for fit, check in halves
+            ]
+            precision = np.mean([g["precision"] or 0.0 for g in got])
+            coverage = float(np.mean([g["coverage"] for g in got]))
+            if precision >= TARGET and coverage > best["coverage"]:
+                best = {"method": name, "fit_target": float(q), "coverage": coverage}
     return best
 
 
