@@ -44,7 +44,7 @@ The LLM picks from a 35-tag shortlist (recall 93.5%) and reads the first 1,000 c
 | Model | Questions | Precision | Recall | Micro-F1 | Seconds per 10 | Tokens |
 |---|---|---|---|---|---|---|
 | gemini-3.5-flash-lite | 500 | 0.340 | 0.604 | 0.435 | 1.38 | 170,581 |
-| openai/gpt-oss-120b (partial, quota) | 490 | 0.331 | 0.530 | 0.407 | 1.43 | 180,220 |
+| openai/gpt-oss-120b | 500 | 0.331 | 0.530 | 0.407 | 1.42 | 183,965 |
 | TF-IDF + logistic regression | 500 | 0.532 | 0.517 | 0.524 | - | 0 |
 | DistilBERT + asymmetric loss | 500 | 0.570 | 0.528 | 0.548 | - | 0 |
 

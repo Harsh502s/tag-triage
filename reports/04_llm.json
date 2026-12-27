@@ -70,31 +70,31 @@
     },
     "groq": {
       "model": "openai/gpt-oss-120b",
-      "complete": false,
-      "rows_scored": 490,
+      "complete": true,
+      "rows_scored": 500,
       "rows_without_answer": 0,
-      "calls": 49,
+      "calls": 50,
       "api_attempts_this_run": 1,
-      "stopped": "HTTP 429",
+      "stopped": null,
       "quality": {
-        "precision": 0.3306,
+        "precision": 0.3308,
         "recall": 0.5303,
-        "micro_f1": 0.4073,
-        "macro_f1": 0.3324,
-        "tags_per_question": 3.7224,
-        "p@1": 0.5122,
-        "p@3": 0.3551,
-        "p@5": 0.2461
+        "micro_f1": 0.4074,
+        "macro_f1": 0.3321,
+        "tags_per_question": 3.706,
+        "p@1": 0.51,
+        "p@3": 0.354,
+        "p@5": 0.2452
       },
       "latency_s_per_call": {
-        "mean": 1.43,
+        "mean": 1.415,
         "p50": 1.375,
-        "p95": 1.865
+        "p95": 1.863
       },
       "tokens": {
-        "input": 145635,
-        "output": 34585,
-        "total": 180220
+        "input": 149121,
+        "output": 34844,
+        "total": 183965
       }
     }
   },
